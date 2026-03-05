@@ -1,0 +1,6 @@
+﻿# ==========================================
+# ðŸ” CRYPTO AUDIT LEDGER DEPENDENCIES
+# ==========================================
+
+pymongo==4.6.0           # To connect Python with MongoDB Atlas
+python-dotenv==1.0.0     # To securely load the .env file (MONGO_URI)
